@@ -1,0 +1,44 @@
+{
+  "model": [
+    "ppo_balance_pure_best.zip"
+  ],
+  "controller": "both",
+  "task": "balance",
+  "difficulty": 0.25,
+  "episodes": 100,
+  "seed": 20261230,
+  "seconds": 30.0,
+  "out": "comparison",
+  "visual": false,
+  "bottom": false,
+  "search_baseline": false,
+  "backend": "pybullet",
+  "results": {
+    "LQR": {
+      "episodes": 100,
+      "success_5s": 1.0,
+      "survival": 1.0,
+      "mean_longest_hold_s": 29.477833333333336,
+      "mean_survival_s": 30.0,
+      "mean_rms_angle_deg": 0.7630384587645374,
+      "mean_torque_squared_integral": 0.25280674730764807,
+      "mean_abs_work_J": 0.16051934573216056,
+      "max_abs_torque_Nm": 4.0,
+      "mean_max_tip_height_m": 2.0,
+      "mean_min_capture_error": 3.2915990773196345e-14
+    },
+    "ppo_balance_pure_best": {
+      "episodes": 100,
+      "success_5s": 0.99,
+      "survival": 0.99,
+      "mean_longest_hold_s": 29.27266666666667,
+      "mean_survival_s": 29.730666666666664,
+      "mean_rms_angle_deg": 0.8097245473595603,
+      "mean_torque_squared_integral": 0.30564397021215195,
+      "mean_abs_work_J": 0.20661220572893768,
+      "max_abs_torque_Nm": 4.0,
+      "mean_max_tip_height_m": 1.9999940761019954,
+      "mean_min_capture_error": 0.00910325320479859
+    }
+  }
+}

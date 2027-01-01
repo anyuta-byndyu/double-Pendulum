@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="acrobot">
+  <link name="base"><visual><geometry><box size=".5 .5 .1"/></geometry></visual><inertial><mass value=".5"/><origin xyz="0 0 0"/><inertia ixx=".01" iyy=".01" izz=".01" ixy="0" ixz="0" iyz="0"/></inertial></link>
+  <link name="link1">
+    <inertial><origin xyz="0 0 -.5"/><mass value=".5"/><inertia ixx=".0419791666667" iyy=".0419791666667" izz=".000625" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 -.5"/><geometry><cylinder radius=".05" length="1"/></geometry><material name="gray B"><color rgba=".3 .3 .3 1"/></material></visual>
+  </link>
+  <link name="link2">
+    <inertial><origin xyz="0 0 -.5"/><mass value=".5"/><inertia ixx=".0419791666667" iyy=".0419791666667" izz=".000625" ixy="0" ixz="0" iyz="0"/></inertial>
+    <visual><origin xyz="0 0 -.5"/><geometry><cylinder radius=".05" length="1"/></geometry><material name="gray C"><color rgba=".5 .5 .5 1"/></material></visual>
+  </link>
+  <joint name="shoulder" type="continuous"><parent link="base"/><child link="link1"/><origin xyz="0 0 -.05"/><axis xyz="0 1 0"/><dynamics damping="0" friction="0"/></joint>
+  <joint name="elbow" type="continuous"><parent link="link1"/><child link="link2"/><origin xyz="0 0 -1"/><axis xyz="0 1 0"/><dynamics damping=".002" friction="0"/></joint>
+</robot>
